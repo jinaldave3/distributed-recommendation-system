@@ -1,0 +1,39 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "Node.js Backend Monitoring",
+    "timezone": "browser",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "API Request Count",
+        "datasource": "Prometheus",
+        "targets": [
+          {
+            "expr": "api_requests_total",
+            "legendFormat": "{{route}}",
+            "refId": "A"
+          }
+        ],
+        "xaxis": {
+          "mode": "time"
+        },
+        "yaxes": [
+          {
+            "format": "short",
+            "label": "Requests",
+            "logBase": 1
+          },
+          {
+            "format": "short"
+          }
+        ],
+        "lines": true,
+        "linewidth": 2
+      }
+    ],
+    "schemaVersion": 27,
+    "version": 1,
+    "refresh": "5s"
+  }
+}
